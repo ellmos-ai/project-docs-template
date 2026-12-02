@@ -13,6 +13,11 @@
   "kind": "template",
   "status": "released",
   "visibility": "public",
+  "languages": ["ar", "bn", "de", "en", "es", "fr", "hi", "ja", "pt", "ru", "zh"],
+  "docs": {
+    "readme": "README.md",
+    "doc_de": "README_de.md"
+  },
   "provides": [
     "quality.project-docs",
     "quality.project-lint"
